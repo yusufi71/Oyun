@@ -1,0 +1,1 @@
+- [freellmapi Skill](.claude/skills/freellmapi/SKILL.md) — freellmapi LLM providers API'si için skill dosyası

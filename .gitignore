@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Capacitor
+android/
+ios/
+*.capacitor.*;
+
+# Build artifacts
+dist/
+.vite/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+
+# Capacitor debug keys
+*.keystore
+
+# Logs
+*.log
+
+# Runtime
+/dist
